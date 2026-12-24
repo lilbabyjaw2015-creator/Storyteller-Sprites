@@ -38,3 +38,13 @@
 
 [hero_assets_all_a882240c470c531701cc98735437f0f5.bundle_Decompiler.com.zip](https://github.com/user-attachments/files/36816997/hero_assets_all_a882240c470c531701cc98735437f0f5.bundle_Decompiler.com.zip)
 
+[ema_assets_all_4723c08cb6401df5610b86a7e92871a7.bundle_Decompiler.com.zip](https://github.com/user-attachments/files/36817124/ema_assets_all_4723c08cb6401df5610b86a7e92871a7.bundle_Decompiler.com.zip)
+
+[hansel_assets_all_2983c5989ece4aa17f492f8f0f243be6.bundle_Decompiler.com.zip](https://github.com/user-attachments/files/36817132/hansel_assets_all_2983c5989ece4aa17f492f8f0f243be6.bundle_Decompiler.com.zip)
+
+[gretel_assets_all_3c50c6502ac15a558f064cd552ef04c3.bundle_Decompiler.com.zip](https://github.com/user-attachments/files/36817137/gretel_assets_all_3c50c6502ac15a558f064cd552ef04c3.bundle_Decompiler.com.zip)
+
+[knight_assets_all.bundle_Decompiler.com.zip](https://github.com/user-attachments/files/36817141/knight_assets_all.bundle_Decompiler.com.zip) (classic edition)
+
+[knight_assets_all_9afc6764be8463d038533429ca6d21df.bundle_Decompiler.com.zip](https://github.com/user-attachments/files/36817149/knight_assets_all_9afc6764be8463d038533429ca6d21df.bundle_Decompiler.com.zip) (special edition)
+
